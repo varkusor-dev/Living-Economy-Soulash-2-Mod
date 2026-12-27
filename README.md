@@ -32,6 +32,17 @@ This repository contains the optional Living Economy Engine Patcher.
 - Living Economy v0.7.14
 
 Future game updates may require an updated patcher.
+## Windows Security Notice
+
+Some Windows configurations may prevent the generated executable from opening because it was downloaded through a browser.
+
+Before proceeding, verify that the generated file matches the expected SHA-256 checksum and check Windows Security for any detections.
+
+If Windows has marked the file as downloaded from the internet, you can review its security status under Properties → General.
+
+Do not disable your antivirus or system-wide security protections.
+
+The original game executable remains unchanged.
 
 ## Privacy and Safety
 
